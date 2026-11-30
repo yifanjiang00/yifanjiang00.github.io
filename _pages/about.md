@@ -29,8 +29,8 @@ Yifan Jiang is an undergraduate student in the [College of Computer Science and 
 His research interests lie primarily in **natural language processing and large language models**, with a particular focus on **post-training and reasoning**. He is interested in developing methods that enhance the reasoning capabilities, reliability, and generalization of large language models. He is also interested in **multimodal learning and reasoning**, exploring how foundation models can effectively understand and reason across different modalities.
 
 <blockquote class="personal-quote">
-  <p lang="en"><em>To gaze upon the immensity of the cosmos and contemplate the richness of life, to let the eyes wander and the mind roam, and to delight in all that can be seen and heard — what a joy it is to be alive!</em></p>
-  <p class="quote-attribution" lang="en">— Wang Xizhi, <cite>Preface to the Orchid Pavilion Gathering</cite>, AD 353</p>
-  <p class="quote-translation" lang="zh">仰观宇宙之大，俯察品类之盛，所以游目骋怀，足以极视听之娱，信可乐也。</p>
-  <p class="quote-attribution" lang="zh">——王羲之《兰亭集序》</p>
+  <p lang="en">Those who know it are not equal to those who love it; those who love it are not equal to those who delight in it.</p>
+  <p class="quote-attribution" lang="en"><em>— Confucius, <cite>Analects</cite> 6.20</em></p>
+  <p class="quote-translation" lang="zh">知之者不如好之者，好之者不如乐之者。</p>
+  <p class="quote-attribution" lang="zh">——孔子《论语·雍也》</p>
 </blockquote>
