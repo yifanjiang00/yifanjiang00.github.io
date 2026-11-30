@@ -29,8 +29,6 @@ Yifan Jiang is an undergraduate student in the [College of Computer Science and 
 His research interests lie primarily in **natural language processing and large language models**, with a particular focus on **post-training and reasoning**. He is interested in developing methods that enhance the reasoning capabilities, reliability, and generalization of large language models. He is also interested in **multimodal learning and reasoning**, exploring how foundation models can effectively understand and reason across different modalities.
 
 <blockquote class="personal-quote">
-  <p lang="en">Those who know it are not equal to those who love it; those who love it are not equal to those who delight in it.</p>
+  <p lang="en"><em>Those who know it are not equal to those who love it; those who love it are not equal to those who delight in it.</em></p>
   <p class="quote-attribution" lang="en"><em>— Confucius, <cite>Analects</cite> 6.20</em></p>
-  <p class="quote-translation" lang="zh">知之者不如好之者，好之者不如乐之者。</p>
-  <p class="quote-attribution" lang="zh">——孔子《论语·雍也》</p>
 </blockquote>
