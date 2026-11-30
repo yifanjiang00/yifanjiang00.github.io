@@ -4,3 +4,6 @@
 "EMNLP":
   url: "https://2026.emnlp.org/"
   color: "#1b3a57"
+
+"ARXIV":
+  color: "#981e32"

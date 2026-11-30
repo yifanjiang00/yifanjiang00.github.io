@@ -230,6 +230,30 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+// Personal quotation on the about page
+
+.personal-quote {
+  clear: both;
+  margin: 1rem 0 1.75rem;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  border-left: 3px solid var(--global-divider-color);
+  font-size: 1rem;
+  line-height: 1.7;
+
+  .quote-translation {
+    margin-top: 1rem;
+    color: var(--global-text-color-light);
+  }
+
+  .quote-attribution {
+    margin-top: 0.5rem;
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+    line-height: 1.5;
+    text-align: right;
+  }
+}
+
 .post-description {
   margin-bottom: 2rem;
   font-size: 0.875rem;
@@ -759,7 +783,7 @@ footer.sticky-bottom {
           display: inline-block;
           background-color: var(--global-theme-color);
           margin-bottom: 0.5rem;
-          color: var(--global-card-bg-color) !important;
+          color: $white-color !important;
 
           a {
             color: white;
