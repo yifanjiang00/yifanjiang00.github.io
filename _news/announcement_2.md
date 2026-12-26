@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I received the national scholarship!
+I received the National Scholarship!

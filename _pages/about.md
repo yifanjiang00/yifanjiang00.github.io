@@ -12,7 +12,10 @@ profile:
     <p>Zhejiang Univserity</p>
     <p>Hangzhou, China</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers:
+  - yuan2026gsm8kv
+  - jiang2026mindthegap
+  - xiao2026threedgameagentbench
 social: true # includes social icons at the bottom of the page
 
 announcements:

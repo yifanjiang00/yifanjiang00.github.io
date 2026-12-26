@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2025-08-01 15:59:00-0400
+date: 2026-10-01
 inline: true
 related_posts: false
 ---
 
-I won the first prize in the College Students' Higher Mathematics Competition of Zhejiang Province!
+Our paper [GSM8K-V](https://zju-real.github.io/GSM8K-V/) was accepted to the main conference at EMNLP 2026!

@@ -110,6 +110,9 @@
         {%- endif -%}
         {% assign more_authors_show = '' %}
         {%- for author in entry.author_array offset: author_array_limit -%}
+          {%- if site.scholar.last_name contains author.last and site.scholar.first_name contains author.first -%}
+            {%- assign more_authors_hide = more_authors_hide | append: ', including ' | append: author.first | append: ' ' | append: author.last -%}
+          {%- endif -%}
           {% assign more_authors_show = more_authors_show | append: author.first | append: ' ' | append: author.last %}
           {% unless forloop.last %}
             {% assign more_authors_show = more_authors_show | append: ', ' %}
@@ -125,9 +128,11 @@
               element.attr('title', '');
               var more_authors_text = element.text() == '{{ more_authors_hide }}' ? '{{ more_authors_show }}' : '{{ more_authors_hide }}';
               var cursorPosition = 0;
+              var step = Math.ceil(more_authors_text.length / 100);
               var textAdder = setInterval(function(){
-                element.html(more_authors_text.substring(0, cursorPosition + 1));
-                if (++cursorPosition == more_authors_text.length){
+                cursorPosition += step;
+                element.html(more_authors_text.substring(0, cursorPosition));
+                if (cursorPosition >= more_authors_text.length){
                   clearInterval(textAdder);
                 }
             }, '{{ site.more_authors_animation_delay }}');
@@ -201,7 +206,7 @@
         <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0" role="button">DOI</a>
       {% endif %}
       {% if entry.arxiv %}
-        <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
+        <a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
       {% endif %}
       {% if entry.hal %}
         <a href="https://hal.science/{{ entry.hal }}" class="btn btn-sm z-depth-0" role="button">HAL</a>

@@ -1,3 +1,6 @@
 <div class="publications">
-  {% bibliography --group_by none --query @*[selected=true]* %}
+  {% for paper in page.selected_papers %}
+    {% nocite paper %}
+  {% endfor %}
+  {% bibliography --group_by none --cited_in_order %}
 </div>
