@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "A growing collection of your cool projects.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -30,13 +30,21 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "news-i-won-the-first-prize-in-the-college-students-higher-mathematics-competition-of-zhejiang-province",
-          title: 'I won the first prize in the College Students’ Higher Mathematics Competition of...',
+        },{id: "news-i-received-the-national-scholarship",
+          title: 'I received the National Scholarship!',
           description: "",
-          section: "News",},{id: "news-i-received-the-national-scholarship",
-          title: 'I received the national scholarship!',
+          section: "News",},{id: "news-our-paper-gsm8k-v-was-accepted-to-the-main-conference-at-emnlp-2026",
+          title: 'Our paper GSM8K-V was accepted to the main conference at EMNLP 2026!',
           description: "",
-          section: "News",},{
+          section: "News",},{id: "news-i-m-joining-uc-berkeley-as-a-visiting-student-through-the-berkeley-global-access-program-bga",
+          title: 'I’m joining UC Berkeley as a visiting student through the Berkeley Global Access...',
+          description: "",
+          section: "News",},{id: "projects-3dgameagentbench",
+          title: '3DGameAgentBench',
+          description: "Can coding agents add new features without breaking existing ones? 3DGameAgentBench tracks 529 user requests across 65 browser-based 3D games and tests each version against the requirements that still apply.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3dgameagentbench/";
+            },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
